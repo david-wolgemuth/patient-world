@@ -1,5 +1,5 @@
 {
-  "day": 404,
+  "day": 405,
   "grid_width": 8,
   "grid_height": 8,
   "cells": [
@@ -36,7 +36,7 @@
         0.6557707193831535
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.21530190836583474
+      "limiting_value": 0.23060241955664407
     },
     {
       "producers": {
@@ -60,8 +60,7 @@
         "mangrove_canopy": 0
       },
       "entity_ids": [
-        4,
-        991
+        4
       ],
       "water": 0.4892842952595291,
       "fertility": 0.6209413642492037,
@@ -70,11 +69,11 @@
         0.4892842952595291
       ],
       "limiting_factor": "facilitation",
-      "limiting_value": 0.3431666666666667
+      "limiting_value": 0.34400000000000003
     },
     {
       "producers": {
-        "fast_grass": 75,
+        "fast_grass": 76,
         "seasonal_annuals": 1,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
@@ -101,11 +100,11 @@
         0.7568718270819382
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.3034374091555254
+      "limiting_value": 0.31873792034633475
     },
     {
       "producers": {
-        "fast_grass": 58,
+        "fast_grass": 59,
         "seasonal_annuals": 1,
         "forb_wildflowers": 2,
         "lichen_crust": 1,
@@ -132,7 +131,7 @@
         0.41191888777522817
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.35349749020638055
+      "limiting_value": 0.3687980013971899
     },
     {
       "producers": {
@@ -190,7 +189,8 @@
         12,
         945,
         992,
-        1001
+        1001,
+        1006
       ],
       "water": 0.6179765922412868,
       "fertility": 0.466132186612209,
@@ -199,7 +199,7 @@
         0.6179765922412868
       ],
       "limiting_factor": "facilitation",
-      "limiting_value": 0.31166666666666665
+      "limiting_value": 0.3125
     },
     {
       "producers": {
@@ -273,7 +273,7 @@
         0.6792557579952907
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.1435720172314321
+      "limiting_value": 0.15887252842224142
     },
     {
       "producers": {
@@ -286,7 +286,7 @@
         "moss_carpet": 25,
         "reed_beds": 1,
         "bog_sedges": 15,
-        "fungal_mat": 2,
+        "fungal_mat": 1,
         "succulent_cluster": 0,
         "desert_bloomers": 0,
         "fruit_trees": 1,
@@ -304,7 +304,7 @@
         0.7828852288827125
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.10593182337245177
+      "limiting_value": 0.1212323345632611
     },
     {
       "producers": {
@@ -334,8 +334,8 @@
       "water_history": [
         0.43868655073338564
       ],
-      "limiting_factor": "temperature",
-      "limiting_value": 0.41251993616449767
+      "limiting_factor": "facilitation",
+      "limiting_value": 0.41425
     },
     {
       "producers": {
@@ -354,7 +354,7 @@
         "fruit_trees": 1,
         "needle_conifers": 1,
         "pioneer_brush": 1,
-        "vine_canopy": 2,
+        "vine_canopy": 3,
         "palm_crowns": 1,
         "mangrove_canopy": 1
       },
@@ -370,7 +370,7 @@
         0.7228513093097522
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.37202117221718356
+      "limiting_value": 0.3873216834079929
     },
     {
       "producers": {
@@ -380,10 +380,10 @@
         "lichen_crust": 0,
         "slow_shrubs": 1,
         "deep_roots": 1,
-        "moss_carpet": 32,
+        "moss_carpet": 33,
         "reed_beds": 3,
         "bog_sedges": 4,
-        "fungal_mat": 2,
+        "fungal_mat": 1,
         "succulent_cluster": 0,
         "desert_bloomers": 0,
         "fruit_trees": 1,
@@ -401,12 +401,12 @@
         0.7892463055917482
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.3815086961082993
+      "limiting_value": 0.3968092072991086
     },
     {
       "producers": {
-        "fast_grass": 81,
-        "seasonal_annuals": 14,
+        "fast_grass": 80,
+        "seasonal_annuals": 15,
         "forb_wildflowers": 1,
         "lichen_crust": 0,
         "slow_shrubs": 1,
@@ -420,7 +420,7 @@
         "fruit_trees": 1,
         "needle_conifers": 1,
         "pioneer_brush": 1,
-        "vine_canopy": 16,
+        "vine_canopy": 19,
         "palm_crowns": 1,
         "mangrove_canopy": 1
       },
@@ -431,8 +431,8 @@
       "water_history": [
         0.7317618657011979
       ],
-      "limiting_factor": "temperature",
-      "limiting_value": 0.5673084575308294
+      "limiting_factor": "facilitation",
+      "limiting_value": 0.574625
     },
     {
       "producers": {
@@ -463,7 +463,7 @@
         0.6309408581027048
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.07777894753776049
+      "limiting_value": 0.09307945872856982
     },
     {
       "producers": {
@@ -494,7 +494,7 @@
         0.49115931026061876
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.09815950349853952
+      "limiting_value": 0.11346001468934885
     },
     {
       "producers": {
@@ -525,11 +525,11 @@
         0.4931163545444121
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.2170684792104185
+      "limiting_value": 0.23236899040122783
     },
     {
       "producers": {
-        "fast_grass": 74,
+        "fast_grass": 75,
         "seasonal_annuals": 1,
         "forb_wildflowers": 1,
         "lichen_crust": 0,
@@ -544,7 +544,7 @@
         "fruit_trees": 1,
         "needle_conifers": 1,
         "pioneer_brush": 1,
-        "vine_canopy": 4,
+        "vine_canopy": 5,
         "palm_crowns": 1,
         "mangrove_canopy": 1
       },
@@ -556,7 +556,7 @@
         0.6542737777057601
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.2723928976144927
+      "limiting_value": 0.28769340880530203
     },
     {
       "producers": {
@@ -591,7 +591,7 @@
     },
     {
       "producers": {
-        "fast_grass": 69,
+        "fast_grass": 70,
         "seasonal_annuals": 1,
         "forb_wildflowers": 1,
         "lichen_crust": 0,
@@ -618,11 +618,11 @@
         0.6592141540986374
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.15296750626322142
+      "limiting_value": 0.16826801745403075
     },
     {
       "producers": {
-        "fast_grass": 67,
+        "fast_grass": 68,
         "seasonal_annuals": 1,
         "forb_wildflowers": 5,
         "lichen_crust": 0,
@@ -649,20 +649,20 @@
         0.6916507191801398
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.27795758239895174
+      "limiting_value": 0.29325809358976107
     },
     {
       "producers": {
-        "fast_grass": 54,
+        "fast_grass": 55,
         "seasonal_annuals": 1,
         "forb_wildflowers": 5,
         "lichen_crust": 0,
         "slow_shrubs": 1,
         "deep_roots": 1,
-        "moss_carpet": 40,
+        "moss_carpet": 41,
         "reed_beds": 3,
         "bog_sedges": 4,
-        "fungal_mat": 2,
+        "fungal_mat": 1,
         "succulent_cluster": 0,
         "desert_bloomers": 0,
         "fruit_trees": 1,
@@ -680,12 +680,12 @@
         0.7958093402546381
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.38445416360915075
+      "limiting_value": 0.3997546747999601
     },
     {
       "producers": {
         "fast_grass": 82,
-        "seasonal_annuals": 15,
+        "seasonal_annuals": 16,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
         "slow_shrubs": 65,
@@ -711,7 +711,7 @@
         0.6738457003959499
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.51588426427211
+      "limiting_value": 0.5311847754629193
     },
     {
       "producers": {
@@ -742,7 +742,7 @@
         0.4916192287856418
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.23955614617981225
+      "limiting_value": 0.2548566573706216
     },
     {
       "producers": {
@@ -804,11 +804,11 @@
         0.7505470505890676
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.4435475165212912
+      "limiting_value": 0.45884802771210054
     },
     {
       "producers": {
-        "fast_grass": 80,
+        "fast_grass": 81,
         "seasonal_annuals": 1,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
@@ -835,15 +835,15 @@
         0.5582527604242657
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.3255954288968024
+      "limiting_value": 0.3408959400876117
     },
     {
       "producers": {
-        "fast_grass": 68,
+        "fast_grass": 69,
         "seasonal_annuals": 1,
         "forb_wildflowers": 1,
         "lichen_crust": 1,
-        "slow_shrubs": 39,
+        "slow_shrubs": 40,
         "deep_roots": 1,
         "moss_carpet": 1,
         "reed_beds": 0,
@@ -866,7 +866,7 @@
         0.505952066599221
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.3871051978422535
+      "limiting_value": 0.40240570903306283
     },
     {
       "producers": {
@@ -959,7 +959,7 @@
         0.6038105174705859
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.0785541425992039
+      "limiting_value": 0.09385465379001323
     },
     {
       "producers": {
@@ -994,7 +994,7 @@
     },
     {
       "producers": {
-        "fast_grass": 62,
+        "fast_grass": 63,
         "seasonal_annuals": 1,
         "forb_wildflowers": 1,
         "lichen_crust": 0,
@@ -1021,11 +1021,11 @@
         0.5688639867198737
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.27925588924828515
+      "limiting_value": 0.2945564004390945
     },
     {
       "producers": {
-        "fast_grass": 25,
+        "fast_grass": 26,
         "seasonal_annuals": 1,
         "forb_wildflowers": 1,
         "lichen_crust": 0,
@@ -1034,7 +1034,7 @@
         "moss_carpet": 46,
         "reed_beds": 1,
         "bog_sedges": 30,
-        "fungal_mat": 2,
+        "fungal_mat": 1,
         "succulent_cluster": 0,
         "desert_bloomers": 0,
         "fruit_trees": 1,
@@ -1114,11 +1114,11 @@
         0.67268414761063
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.21037943131588877
+      "limiting_value": 0.2256799425066981
     },
     {
       "producers": {
-        "fast_grass": 71,
+        "fast_grass": 72,
         "seasonal_annuals": 1,
         "forb_wildflowers": 1,
         "lichen_crust": 0,
@@ -1133,7 +1133,7 @@
         "fruit_trees": 1,
         "needle_conifers": 1,
         "pioneer_brush": 1,
-        "vine_canopy": 3,
+        "vine_canopy": 4,
         "palm_crowns": 1,
         "mangrove_canopy": 1
       },
@@ -1145,15 +1145,15 @@
         0.6563847194319232
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.31114346774582613
+      "limiting_value": 0.32644397893663546
     },
     {
       "producers": {
         "fast_grass": 85,
-        "seasonal_annuals": 4,
+        "seasonal_annuals": 5,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
-        "slow_shrubs": 31,
+        "slow_shrubs": 30,
         "deep_roots": 1,
         "moss_carpet": 1,
         "reed_beds": 0,
@@ -1176,11 +1176,11 @@
         0.5814894825316826
       ],
       "limiting_factor": "facilitation",
-      "limiting_value": 0.52475
+      "limiting_value": 0.526
     },
     {
       "producers": {
-        "fast_grass": 55,
+        "fast_grass": 56,
         "seasonal_annuals": 1,
         "forb_wildflowers": 2,
         "lichen_crust": 1,
@@ -1207,11 +1207,11 @@
         0.5053556203004363
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.15747544566244198
+      "limiting_value": 0.1727759568532513
     },
     {
       "producers": {
-        "fast_grass": 76,
+        "fast_grass": 77,
         "seasonal_annuals": 1,
         "forb_wildflowers": 5,
         "lichen_crust": 0,
@@ -1238,11 +1238,11 @@
         0.7650511357379283
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.22935119221354283
+      "limiting_value": 0.24465170340435216
     },
     {
       "producers": {
-        "fast_grass": 67,
+        "fast_grass": 68,
         "seasonal_annuals": 1,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
@@ -1257,7 +1257,7 @@
         "fruit_trees": 1,
         "needle_conifers": 1,
         "pioneer_brush": 1,
-        "vine_canopy": 1,
+        "vine_canopy": 2,
         "palm_crowns": 1,
         "mangrove_canopy": 1
       },
@@ -1269,12 +1269,12 @@
         0.6555797979464021
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.14198787847414396
+      "limiting_value": 0.1572883896649533
     },
     {
       "producers": {
         "fast_grass": 83,
-        "seasonal_annuals": 9,
+        "seasonal_annuals": 10,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
         "slow_shrubs": 1,
@@ -1288,7 +1288,7 @@
         "fruit_trees": 1,
         "needle_conifers": 1,
         "pioneer_brush": 1,
-        "vine_canopy": 16,
+        "vine_canopy": 19,
         "palm_crowns": 1,
         "mangrove_canopy": 1
       },
@@ -1300,7 +1300,7 @@
         0.7050043200300605
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.517460204522698
+      "limiting_value": 0.5327607157135074
     },
     {
       "producers": {
@@ -1331,7 +1331,7 @@
         0.6121414688780711
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.24477795154716708
+      "limiting_value": 0.2600784627379763
     },
     {
       "producers": {
@@ -1366,7 +1366,7 @@
     },
     {
       "producers": {
-        "fast_grass": 58,
+        "fast_grass": 59,
         "seasonal_annuals": 1,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
@@ -1393,11 +1393,11 @@
         0.7326662117444718
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.08503941724087571
+      "limiting_value": 0.10033992843168504
     },
     {
       "producers": {
-        "fast_grass": 65,
+        "fast_grass": 66,
         "seasonal_annuals": 1,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
@@ -1424,7 +1424,7 @@
         0.7512038396816163
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.10167638858509043
+      "limiting_value": 0.11697689977589976
     },
     {
       "producers": {
@@ -1443,7 +1443,7 @@
         "fruit_trees": 1,
         "needle_conifers": 1,
         "pioneer_brush": 1,
-        "vine_canopy": 5,
+        "vine_canopy": 6,
         "palm_crowns": 1,
         "mangrove_canopy": 0
       },
@@ -1459,7 +1459,7 @@
     },
     {
       "producers": {
-        "fast_grass": 69,
+        "fast_grass": 70,
         "seasonal_annuals": 1,
         "forb_wildflowers": 5,
         "lichen_crust": 0,
@@ -1474,7 +1474,7 @@
         "fruit_trees": 1,
         "needle_conifers": 1,
         "pioneer_brush": 1,
-        "vine_canopy": 1,
+        "vine_canopy": 2,
         "palm_crowns": 1,
         "mangrove_canopy": 1
       },
@@ -1486,11 +1486,11 @@
         0.7063337717227951
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.33545374420360186
+      "limiting_value": 0.3507542553944112
     },
     {
       "producers": {
-        "fast_grass": 76,
+        "fast_grass": 75,
         "seasonal_annuals": 1,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
@@ -1505,7 +1505,7 @@
         "fruit_trees": 1,
         "needle_conifers": 1,
         "pioneer_brush": 1,
-        "vine_canopy": 21,
+        "vine_canopy": 24,
         "palm_crowns": 1,
         "mangrove_canopy": 1
       },
@@ -1521,11 +1521,11 @@
     },
     {
       "producers": {
-        "fast_grass": 71,
+        "fast_grass": 72,
         "seasonal_annuals": 1,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
-        "slow_shrubs": 41,
+        "slow_shrubs": 42,
         "deep_roots": 1,
         "moss_carpet": 1,
         "reed_beds": 0,
@@ -1548,7 +1548,7 @@
         0.5692551760803548
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.3738619706120381
+      "limiting_value": 0.3891624818028474
     },
     {
       "producers": {
@@ -1579,20 +1579,20 @@
         0.6919724276359904
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.23731409212490007
+      "limiting_value": 0.2526146033157094
     },
     {
       "producers": {
-        "fast_grass": 46,
+        "fast_grass": 47,
         "seasonal_annuals": 1,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
         "slow_shrubs": 1,
         "deep_roots": 1,
-        "moss_carpet": 46,
+        "moss_carpet": 48,
         "reed_beds": 1,
         "bog_sedges": 3,
-        "fungal_mat": 2,
+        "fungal_mat": 1,
         "succulent_cluster": 0,
         "desert_bloomers": 0,
         "fruit_trees": 1,
@@ -1610,11 +1610,11 @@
         0.7980597426643579
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.31314436769306553
+      "limiting_value": 0.32844487888387486
     },
     {
       "producers": {
-        "fast_grass": 57,
+        "fast_grass": 58,
         "seasonal_annuals": 1,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
@@ -1641,7 +1641,7 @@
         0.6070303364142363
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.1851027195632975
+      "limiting_value": 0.20040323075410682
     },
     {
       "producers": {
@@ -1659,7 +1659,7 @@
         "desert_bloomers": 1,
         "fruit_trees": 1,
         "needle_conifers": 1,
-        "pioneer_brush": 26,
+        "pioneer_brush": 27,
         "vine_canopy": 1,
         "palm_crowns": 1,
         "mangrove_canopy": 0
@@ -1672,7 +1672,7 @@
         0.5352342248589822
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.18835315690230936
+      "limiting_value": 0.2036536680931187
     },
     {
       "producers": {
@@ -1734,7 +1734,7 @@
         0.49157671352446175
       ],
       "limiting_factor": "facilitation",
-      "limiting_value": 0.46875
+      "limiting_value": 0.46937500000000004
     },
     {
       "producers": {
@@ -1801,7 +1801,7 @@
     {
       "producers": {
         "fast_grass": 85,
-        "seasonal_annuals": 2,
+        "seasonal_annuals": 3,
         "forb_wildflowers": 1,
         "lichen_crust": 0,
         "slow_shrubs": 1,
@@ -1815,7 +1815,7 @@
         "fruit_trees": 1,
         "needle_conifers": 1,
         "pioneer_brush": 1,
-        "vine_canopy": 31,
+        "vine_canopy": 36,
         "palm_crowns": 1,
         "mangrove_canopy": 1
       },
@@ -1827,11 +1827,11 @@
         0.6284172373301138
       ],
       "limiting_factor": "facilitation",
-      "limiting_value": 0.51
+      "limiting_value": 0.5115000000000001
     },
     {
       "producers": {
-        "fast_grass": 58,
+        "fast_grass": 59,
         "seasonal_annuals": 1,
         "forb_wildflowers": 1,
         "lichen_crust": 0,
@@ -1858,11 +1858,11 @@
         0.7229987991066574
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.10844280588165722
+      "limiting_value": 0.12374331707246655
     },
     {
       "producers": {
-        "fast_grass": 72,
+        "fast_grass": 73,
         "seasonal_annuals": 1,
         "forb_wildflowers": 2,
         "lichen_crust": 0,
@@ -1889,12 +1889,12 @@
         0.572420472962551
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.3304991181663681
+      "limiting_value": 0.34579962935717745
     },
     {
       "producers": {
-        "fast_grass": 80,
-        "seasonal_annuals": 8,
+        "fast_grass": 81,
+        "seasonal_annuals": 9,
         "forb_wildflowers": 1,
         "lichen_crust": 0,
         "slow_shrubs": 1,
@@ -1908,7 +1908,7 @@
         "fruit_trees": 1,
         "needle_conifers": 1,
         "pioneer_brush": 1,
-        "vine_canopy": 39,
+        "vine_canopy": 45,
         "palm_crowns": 1,
         "mangrove_canopy": 1
       },
@@ -1920,7 +1920,7 @@
         0.6916303397839403
       ],
       "limiting_factor": "facilitation",
-      "limiting_value": 0.5188333333333334
+      "limiting_value": 0.5205
     },
     {
       "producers": {
@@ -1951,7 +1951,7 @@
         0.43936714846078356
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.25386588058134096
+      "limiting_value": 0.2691663917721503
     },
     {
       "producers": {
@@ -1979,7 +1979,8 @@
         960,
         993,
         997,
-        1005
+        1005,
+        1007
       ],
       "water": 0.7446690145411164,
       "fertility": 0.4745969001760857,
@@ -1988,7 +1989,7 @@
         0.7446690145411164
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.16440966240885013
+      "limiting_value": 0.17971017359965946
     },
     {
       "producers": {
@@ -2023,7 +2024,7 @@
         0.5794454191332528
       ],
       "limiting_factor": "temperature",
-      "limiting_value": 0.2174114041445273
+      "limiting_value": 0.23271191533533664
     }
   ],
   "entities": {
@@ -2033,7 +2034,7 @@
       "x": 0,
       "y": 0,
       "hunger": 0,
-      "age": 409,
+      "age": 410,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2043,7 +2044,7 @@
       "x": 1,
       "y": 0,
       "hunger": 0,
-      "age": 405,
+      "age": 406,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2053,7 +2054,7 @@
       "x": 5,
       "y": 0,
       "hunger": 0,
-      "age": 422,
+      "age": 423,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2063,7 +2064,7 @@
       "x": 6,
       "y": 0,
       "hunger": 0,
-      "age": 408,
+      "age": 409,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2073,7 +2074,7 @@
       "x": 2,
       "y": 1,
       "hunger": 0,
-      "age": 416,
+      "age": 417,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2083,7 +2084,7 @@
       "x": 7,
       "y": 7,
       "hunger": 0,
-      "age": 419,
+      "age": 420,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2093,7 +2094,7 @@
       "x": 7,
       "y": 0,
       "hunger": 0,
-      "age": 401,
+      "age": 402,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2103,7 +2104,7 @@
       "x": 6,
       "y": 7,
       "hunger": 0,
-      "age": 398,
+      "age": 399,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2113,7 +2114,7 @@
       "x": 5,
       "y": 0,
       "hunger": 8,
-      "age": 34,
+      "age": 35,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2123,7 +2124,7 @@
       "x": 7,
       "y": 0,
       "hunger": 4,
-      "age": 30,
+      "age": 31,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2133,7 +2134,7 @@
       "x": 6,
       "y": 0,
       "hunger": 9,
-      "age": 29,
+      "age": 30,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2143,7 +2144,7 @@
       "x": 7,
       "y": 7,
       "hunger": 8,
-      "age": 29,
+      "age": 30,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2153,7 +2154,7 @@
       "x": 6,
       "y": 7,
       "hunger": 3,
-      "age": 28,
+      "age": 29,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2163,7 +2164,7 @@
       "x": 0,
       "y": 0,
       "hunger": 5,
-      "age": 26,
+      "age": 27,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2173,17 +2174,7 @@
       "x": 2,
       "y": 1,
       "hunger": 4,
-      "age": 24,
-      "health": 100,
-      "reproduction_cooldown": 0
-    },
-    "991": {
-      "id": 991,
-      "type": "rabbit",
-      "x": 1,
-      "y": 0,
-      "hunger": 9,
-      "age": 9,
+      "age": 25,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2192,8 +2183,8 @@
       "type": "rabbit",
       "x": 5,
       "y": 0,
-      "hunger": 8,
-      "age": 8,
+      "hunger": 9,
+      "age": 9,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2202,8 +2193,8 @@
       "type": "rabbit",
       "x": 6,
       "y": 7,
-      "hunger": 8,
-      "age": 8,
+      "hunger": 9,
+      "age": 9,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2212,8 +2203,8 @@
       "type": "rabbit",
       "x": 2,
       "y": 1,
-      "hunger": 7,
-      "age": 7,
+      "hunger": 8,
+      "age": 8,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2222,8 +2213,8 @@
       "type": "rabbit",
       "x": 6,
       "y": 0,
-      "hunger": 5,
-      "age": 5,
+      "hunger": 6,
+      "age": 6,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2232,8 +2223,8 @@
       "type": "rabbit",
       "x": 7,
       "y": 7,
-      "hunger": 5,
-      "age": 5,
+      "hunger": 6,
+      "age": 6,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2242,8 +2233,8 @@
       "type": "rabbit",
       "x": 6,
       "y": 7,
-      "hunger": 5,
-      "age": 5,
+      "hunger": 6,
+      "age": 6,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2252,8 +2243,8 @@
       "type": "rabbit",
       "x": 6,
       "y": 0,
-      "hunger": 4,
-      "age": 4,
+      "hunger": 5,
+      "age": 5,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2262,8 +2253,8 @@
       "type": "rabbit",
       "x": 7,
       "y": 0,
-      "hunger": 4,
-      "age": 4,
+      "hunger": 5,
+      "age": 5,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2272,8 +2263,8 @@
       "type": "rabbit",
       "x": 0,
       "y": 0,
-      "hunger": 3,
-      "age": 3,
+      "hunger": 4,
+      "age": 4,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2282,8 +2273,8 @@
       "type": "rabbit",
       "x": 5,
       "y": 0,
-      "hunger": 3,
-      "age": 3,
+      "hunger": 4,
+      "age": 4,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2292,8 +2283,8 @@
       "type": "rabbit",
       "x": 6,
       "y": 0,
-      "hunger": 3,
-      "age": 3,
+      "hunger": 4,
+      "age": 4,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2302,8 +2293,8 @@
       "type": "rabbit",
       "x": 7,
       "y": 0,
-      "hunger": 1,
-      "age": 1,
+      "hunger": 2,
+      "age": 2,
       "health": 100,
       "reproduction_cooldown": 0
     },
@@ -2312,13 +2303,33 @@
       "type": "rabbit",
       "x": 6,
       "y": 0,
-      "hunger": 0,
-      "age": 0,
+      "hunger": 1,
+      "age": 1,
       "health": 100,
       "reproduction_cooldown": 0
     },
     "1005": {
       "id": 1005,
+      "type": "rabbit",
+      "x": 6,
+      "y": 7,
+      "hunger": 1,
+      "age": 1,
+      "health": 100,
+      "reproduction_cooldown": 0
+    },
+    "1006": {
+      "id": 1006,
+      "type": "rabbit",
+      "x": 5,
+      "y": 0,
+      "hunger": 0,
+      "age": 0,
+      "health": 100,
+      "reproduction_cooldown": 0
+    },
+    "1007": {
+      "id": 1007,
       "type": "rabbit",
       "x": 6,
       "y": 7,
@@ -2328,6 +2339,6 @@
       "reproduction_cooldown": 0
     }
   },
-  "next_entity_id": 1006,
+  "next_entity_id": 1008,
   "_migration_version": 3
 }
